@@ -1,47 +1,47 @@
 {
 "btc": {
 "big_players": [
-117,
-93
+118,
+94
 ],
 "dollar": [
 97,
 76
 ],
 "rates": [
-117,
+118,
 51
 ],
 "open_gaps": [
-113,
-26
+114,
+27
 ],
 "first_hour": [
 43,
 23
 ],
 "yesterday": [
-117,
+118,
 72
 ],
 "last_week": [
-117,
+118,
 85
 ],
 "vwap": [
-110,
+111,
 64
 ],
 "trend_ladder": [
-64,
+65,
 23
 ],
 "tf_agree": [
-78,
+79,
 58
 ],
 "open_lines": [
-117,
+118,
 86
 ],
 "pcr_today": [
@@ -49,24 +49,24 @@
 48
 ],
 "big_option_trades": [
-117,
-63
+118,
+64
 ],
 "us_buyers": [
-109,
-87
+110,
+88
 ],
 "whales": [
 79,
 16
 ],
 "stock_mood": [
-41,
-30
+42,
+31
 ],
 "world_money": [
-117,
-51
+118,
+52
 ],
 "stablecoins": [
 20,
@@ -77,7 +77,7 @@
 11
 ],
 "strong_levels": [
-32,
+33,
 19
 ],
 "buyers_sellers": [
@@ -97,7 +97,7 @@
 5
 ],
 "busy_zones": [
-53,
+54,
 38
 ],
 "move_speed": [
@@ -109,7 +109,7 @@
 6
 ],
 "clean_choppy": [
-27,
+28,
 22
 ],
 "max_pain": [
@@ -117,12 +117,12 @@
 8
 ],
 "option_walls": [
-61,
-46
+62,
+47
 ],
 "money_in_out": [
-38,
-22
+39,
+23
 ],
 "crowd": [
 8,
