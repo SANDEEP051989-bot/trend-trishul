@@ -1,7 +1,7 @@
 {
 "btc": {
 "big_players": [
-121,
+122,
 96
 ],
 "dollar": [
@@ -13,7 +13,7 @@
 51
 ],
 "open_gaps": [
-117,
+118,
 28
 ],
 "first_hour": [
@@ -21,19 +21,19 @@
 25
 ],
 "yesterday": [
-121,
-73
+122,
+74
 ],
 "last_week": [
-121,
+122,
 87
 ],
 "vwap": [
-114,
-66
+115,
+67
 ],
 "trend_ladder": [
-67,
+68,
 23
 ],
 "tf_agree": [
@@ -41,31 +41,31 @@
 60
 ],
 "open_lines": [
-121,
+122,
 88
 ],
 "pcr_today": [
-65,
+66,
 49
 ],
 "big_option_trades": [
-121,
-65
+122,
+66
 ],
 "us_buyers": [
-113,
+114,
 90
 ],
 "whales": [
-79,
+80,
 16
 ],
 "stock_mood": [
-45,
+46,
 33
 ],
 "world_money": [
-121,
+122,
 54
 ],
 "stablecoins": [
@@ -77,15 +77,15 @@
 12
 ],
 "strong_levels": [
-34,
-19
+35,
+20
 ],
 "buyers_sellers": [
 57,
 39
 ],
 "verdict": [
-88,
+89,
 60
 ],
 "asia_box": [
@@ -117,16 +117,16 @@
 8
 ],
 "option_walls": [
-65,
+66,
 49
 ],
 "money_in_out": [
-42,
+43,
 25
 ],
 "crowd": [
-9,
-3
+10,
+4
 ],
 "push_weaker": [
 5,
@@ -147,8 +147,8 @@
 },
 "gold": {
 "strong_levels": [
-29,
-17
+32,
+20
 ],
 "option_walls": [
 48,
@@ -159,31 +159,31 @@
 37
 ],
 "rates": [
-69,
-17
+73,
+20
 ],
 "open_gaps": [
-69,
-32
+73,
+36
 ],
 "yesterday": [
-69,
-44
+73,
+47
 ],
 "last_week": [
-69,
-40
+73,
+44
 ],
 "vwap": [
-62,
-37
+66,
+41
 ],
 "busy_zones": [
-45,
-29
+49,
+32
 ],
 "trend_ladder": [
-44,
+45,
 16
 ],
 "tf_agree": [
@@ -191,75 +191,75 @@
 32
 ],
 "open_lines": [
-69,
-38
+73,
+41
 ],
 "buyers_sellers": [
-41,
-25
+44,
+28
 ],
 "big_option_trades": [
-62,
-20
+66,
+23
 ],
 "silver_check": [
-64,
+67,
 22
 ],
 "central_banks": [
-69,
-17
+73,
+21
 ],
 "stock_mood": [
-17,
-5
+21,
+9
 ],
 "world_money": [
-69,
+73,
 17
 ],
 "verdict": [
-51,
-24
+53,
+26
 ],
 "clean_choppy": [
 27,
 20
 ],
 "gs_ratio": [
-12,
+13,
 10
 ],
 "miners": [
-12,
+13,
 2
 ],
 "inflation_exp": [
-8,
+9,
 7
 ],
 "weekly_trend": [
-12,
+13,
 10
 ],
 "move_speed": [
-21,
-11
+25,
+15
 ],
 "first_hour": [
-26,
-20
+27,
+21
 ],
 "asia_box": [
 24,
 17
 ],
 "pcr_today": [
-21,
-4
+24,
+7
 ],
 "money_in_out": [
-38,
+42,
 20
 ],
 "stretch": [
@@ -267,8 +267,8 @@
 11
 ],
 "max_pain": [
-6,
-1
+10,
+5
 ],
 "push_weaker": [
 7,
