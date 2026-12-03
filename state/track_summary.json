@@ -1,95 +1,95 @@
 {
 "btc": {
 "big_players": [
-123,
-96
+125,
+97
 ],
 "dollar": [
-97,
+98,
 76
 ],
 "rates": [
-118,
+119,
 51
 ],
 "open_gaps": [
-119,
-29
+121,
+30
 ],
 "first_hour": [
-46,
+47,
 25
 ],
 "yesterday": [
-123,
+125,
 74
 ],
 "last_week": [
-123,
+125,
 87
 ],
 "vwap": [
-116,
+118,
 67
 ],
 "trend_ladder": [
-68,
-23
+69,
+24
 ],
 "tf_agree": [
-83,
+85,
 60
 ],
 "open_lines": [
-123,
+125,
 88
 ],
 "pcr_today": [
-67,
-49
+69,
+50
 ],
 "big_option_trades": [
-123,
-66
+125,
+67
 ],
 "us_buyers": [
-115,
-90
+117,
+91
 ],
 "whales": [
-81,
-16
+83,
+17
 ],
 "stock_mood": [
-47,
+48,
 33
 ],
 "world_money": [
-123,
-54
+125,
+55
 ],
 "stablecoins": [
-21,
+22,
 18
 ],
 "weekly_trend": [
-21,
+22,
 12
 ],
 "strong_levels": [
-36,
+37,
 20
 ],
 "buyers_sellers": [
-58,
+60,
 39
 ],
 "verdict": [
-90,
-60
+92,
+61
 ],
 "asia_box": [
-34,
+35,
 18
 ],
 "eth_lead": [
@@ -97,7 +97,7 @@
 5
 ],
 "busy_zones": [
-54,
+56,
 38
 ],
 "move_speed": [
@@ -117,12 +117,12 @@
 8
 ],
 "option_walls": [
-67,
-49
+69,
+50
 ],
 "money_in_out": [
-44,
-25
+46,
+26
 ],
 "crowd": [
 10,
@@ -133,134 +133,134 @@
 3
 ],
 "fear_greed": [
-8,
-2
+9,
+3
 ],
 "forced_closings": [
 1,
 1
 ],
 "hash_ribbon": [
-2,
+3,
 2
 ]
 },
 "gold": {
 "strong_levels": [
-32,
-20
+34,
+21
 ],
 "option_walls": [
 48,
 25
 ],
 "dollar": [
-52,
-37
+53,
+38
 ],
 "rates": [
-73,
+74,
 20
 ],
 "open_gaps": [
-73,
-36
+75,
+38
 ],
 "yesterday": [
-73,
-47
+75,
+48
 ],
 "last_week": [
-73,
+75,
 44
 ],
 "vwap": [
-66,
-41
+68,
+42
 ],
 "busy_zones": [
-49,
-32
+50,
+33
 ],
 "trend_ladder": [
-45,
-16
+46,
+17
 ],
 "tf_agree": [
 54,
 32
 ],
 "open_lines": [
-73,
-41
+75,
+42
 ],
 "buyers_sellers": [
-44,
-28
+45,
+29
 ],
 "big_option_trades": [
-66,
-23
+67,
+24
 ],
 "silver_check": [
-67,
+68,
 22
 ],
 "central_banks": [
-73,
+75,
 21
 ],
 "stock_mood": [
-21,
+22,
 9
 ],
 "world_money": [
-73,
-17
+75,
+19
 ],
 "verdict": [
-53,
-26
+54,
+27
 ],
 "clean_choppy": [
 27,
 20
 ],
 "gs_ratio": [
-13,
-10
+14,
+11
 ],
 "miners": [
-13,
+14,
 2
 ],
 "inflation_exp": [
-9,
-7
+10,
+8
 ],
 "weekly_trend": [
-13,
-10
+14,
+11
 ],
 "move_speed": [
 25,
 15
 ],
 "first_hour": [
-27,
-21
+28,
+22
 ],
 "asia_box": [
-24,
-17
+25,
+18
 ],
 "pcr_today": [
 24,
 7
 ],
 "money_in_out": [
-42,
-20
+44,
+22
 ],
 "stretch": [
 29,
@@ -275,8 +275,8 @@
 3
 ],
 "big_players": [
-5,
-1
+6,
+2
 ]
 }
 }
