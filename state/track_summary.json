@@ -1,63 +1,63 @@
 {
 "btc": {
 "big_players": [
-128,
+130,
 100
 ],
 "dollar": [
-101,
+103,
 79
 ],
 "rates": [
-119,
+121,
 51
 ],
 "open_gaps": [
-124,
-30
+126,
+32
 ],
 "first_hour": [
 49,
 27
 ],
 "yesterday": [
-128,
-77
+130,
+78
 ],
 "last_week": [
-128,
+130,
 90
 ],
 "vwap": [
-121,
-70
+123,
+71
 ],
 "trend_ladder": [
-71,
+73,
 26
 ],
 "tf_agree": [
-88,
+90,
 63
 ],
 "open_lines": [
-128,
+130,
 91
 ],
 "pcr_today": [
-72,
+74,
 53
 ],
 "big_option_trades": [
-128,
+129,
 69
 ],
 "us_buyers": [
-120,
+121,
 94
 ],
 "whales": [
-86,
+88,
 20
 ],
 "stock_mood": [
@@ -77,15 +77,15 @@
 12
 ],
 "strong_levels": [
-37,
-20
+38,
+21
 ],
 "buyers_sellers": [
 62,
 41
 ],
 "verdict": [
-95,
+97,
 64
 ],
 "asia_box": [
@@ -97,11 +97,11 @@
 5
 ],
 "busy_zones": [
-58,
+59,
 40
 ],
 "move_speed": [
-42,
+43,
 23
 ],
 "stretch": [
@@ -117,11 +117,11 @@
 8
 ],
 "option_walls": [
-72,
+74,
 53
 ],
 "money_in_out": [
-49,
+51,
 29
 ],
 "crowd": [
@@ -147,15 +147,15 @@
 },
 "gold": {
 "strong_levels": [
-34,
-21
+35,
+22
 ],
 "option_walls": [
 48,
 25
 ],
 "dollar": [
-53,
+56,
 38
 ],
 "rates": [
@@ -163,67 +163,67 @@
 20
 ],
 "open_gaps": [
-75,
-38
+78,
+39
 ],
 "yesterday": [
-75,
-48
+78,
+50
 ],
 "last_week": [
-75,
-44
+78,
+47
 ],
 "vwap": [
-68,
-42
+71,
+44
 ],
 "busy_zones": [
-50,
-33
+53,
+35
 ],
 "trend_ladder": [
-46,
-17
+47,
+18
 ],
 "tf_agree": [
-54,
-32
+57,
+34
 ],
 "open_lines": [
-75,
-42
+78,
+44
 ],
 "buyers_sellers": [
-45,
-29
+47,
+30
 ],
 "big_option_trades": [
-67,
-24
+70,
+25
 ],
 "silver_check": [
-68,
-22
+71,
+25
 ],
 "central_banks": [
-75,
-21
+78,
+24
 ],
 "stock_mood": [
 22,
 9
 ],
 "world_money": [
-75,
+76,
 19
 ],
 "verdict": [
-54,
+55,
 27
 ],
 "clean_choppy": [
-27,
+28,
 20
 ],
 "gs_ratio": [
@@ -243,39 +243,39 @@
 11
 ],
 "move_speed": [
-25,
-15
+26,
+16
 ],
 "first_hour": [
-28,
-22
+30,
+23
 ],
 "asia_box": [
-25,
-18
+27,
+20
 ],
 "pcr_today": [
-24,
-7
+25,
+8
 ],
 "money_in_out": [
-44,
+47,
 22
 ],
 "stretch": [
-29,
+30,
 11
 ],
 "max_pain": [
-10,
+13,
 5
 ],
 "push_weaker": [
-7,
-3
+8,
+4
 ],
 "big_players": [
-6,
+9,
 2
 ]
 }
