@@ -1,48 +1,5 @@
 [
 {
-"t": 1796707065.755937,
-"a": "gold",
-"p": 3802.699951171875,
-"v": {
-"option_walls": 1.0,
-"big_players": -1.0,
-"rates": -1.0,
-"open_gaps": -0.5,
-"yesterday": 0.3,
-"last_week": 0.3,
-"vwap": -1.0,
-"trend_ladder": 1.0,
-"tf_agree": 1.0,
-"open_lines": -0.3333333333333333,
-"big_option_trades": 0.5,
-"silver_check": 1.0,
-"central_banks": 0.5,
-"stock_mood": 0.5
-}
-},
-{
-"t": 1796707065.755937,
-"a": "btc",
-"p": 47392.33,
-"v": {
-"strong_levels": 0.5,
-"option_walls": -1.0,
-"money_in_out": -1.0,
-"big_players": -1.0,
-"rates": -1.0,
-"open_gaps": -0.5,
-"yesterday": -0.3,
-"last_week": 0.3,
-"vwap": 1.0,
-"open_lines": -0.3333333333333333,
-"pcr_today": -1.0,
-"big_option_trades": 0.5,
-"whales": -1.0,
-"stock_mood": -1.0,
-"verdict": -1
-}
-},
-{
 "t": 1796749171.626505,
 "a": "gold",
 "p": 3794.5,
@@ -91,6 +48,69 @@
 "whales": -1.0,
 "stock_mood": -1.0,
 "verdict": -1
+}
+},
+{
+"t": 1796829257.310506,
+"a": "gold",
+"p": 3820.0,
+"v": {
+"strong_levels": -0.5,
+"option_walls": 1.0,
+"money_in_out": 1.0,
+"big_players": -1.0,
+"rates": -1.0,
+"open_gaps": -0.5,
+"asia_box": 1.0,
+"first_hour": 1.0,
+"yesterday": 0.3,
+"last_week": 0.3,
+"vwap": 1.0,
+"busy_zones": 1.0,
+"trend_ladder": 1.0,
+"tf_agree": 1.0,
+"open_lines": 0.3333333333333333,
+"buyers_sellers": 1.0,
+"pcr_today": 1.0,
+"big_option_trades": -0.5,
+"silver_check": 1.0,
+"central_banks": 0.5,
+"gs_ratio": -0.5,
+"miners": 1.0,
+"season": 0.5,
+"weekly_trend": -1.0,
+"verdict": 1
+}
+},
+{
+"t": 1796829257.310506,
+"a": "btc",
+"p": 50503.54,
+"v": {
+"option_walls": -1.0,
+"big_players": -1.0,
+"rates": -1.0,
+"crowd": 0.5,
+"open_gaps": -0.5,
+"asia_box": 1.0,
+"yesterday": 1.0,
+"last_week": 0.3,
+"vwap": 1.0,
+"busy_zones": 1.0,
+"tf_agree": 1.0,
+"clean_choppy": 1.0,
+"stretch": -0.5,
+"open_lines": 0.3333333333333333,
+"buyers_sellers": 1.0,
+"max_pain": 0.5,
+"big_option_trades": -0.5,
+"whales": -1.0,
+"stablecoins": -0.5,
+"fear_greed": 0.5,
+"mvrv": 0.5,
+"eth_lead": -0.5,
+"weekly_trend": -1.0,
+"hash_ribbon": -0.3
 }
 }
 ]
