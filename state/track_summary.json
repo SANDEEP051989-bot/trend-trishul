@@ -1,55 +1,55 @@
 {
 "btc": {
 "big_players": [
-145,
+147,
 106
 ],
 "dollar": [
-113,
-84
+115,
+86
 ],
 "rates": [
-135,
+137,
 56
 ],
 "open_gaps": [
-140,
-41
+142,
+43
 ],
 "first_hour": [
-53,
-30
+54,
+31
 ],
 "yesterday": [
-145,
+147,
 82
 ],
 "last_week": [
-145,
-97
+147,
+99
 ],
 "vwap": [
-136,
+138,
 77
 ],
 "trend_ladder": [
-83,
-32
+84,
+33
 ],
 "tf_agree": [
-98,
+99,
 64
 ],
 "open_lines": [
-145,
-97
+147,
+99
 ],
 "pcr_today": [
 79,
 55
 ],
 "big_option_trades": [
-144,
+146,
 77
 ],
 "us_buyers": [
@@ -57,47 +57,47 @@
 99
 ],
 "whales": [
-103,
+105,
 28
 ],
 "stock_mood": [
-59,
+61,
 36
 ],
 "world_money": [
-136,
-60
+138,
+62
 ],
 "stablecoins": [
-26,
-21
+27,
+22
 ],
 "weekly_trend": [
-26,
-15
+27,
+16
 ],
 "strong_levels": [
 43,
 24
 ],
 "buyers_sellers": [
-71,
+72,
 42
 ],
 "verdict": [
-106,
+107,
 65
 ],
 "asia_box": [
-42,
+43,
 22
 ],
 "eth_lead": [
-9,
+10,
 7
 ],
 "busy_zones": [
-70,
+72,
 43
 ],
 "move_speed": [
@@ -105,11 +105,11 @@
 23
 ],
 "stretch": [
-35,
-7
+36,
+8
 ],
 "clean_choppy": [
-37,
+39,
 28
 ],
 "max_pain": [
@@ -117,11 +117,11 @@
 9
 ],
 "option_walls": [
-89,
-59
+91,
+61
 ],
 "money_in_out": [
-60,
+62,
 30
 ],
 "crowd": [
@@ -133,7 +133,7 @@
 3
 ],
 "fear_greed": [
-13,
+14,
 4
 ],
 "forced_closings": [
@@ -141,89 +141,89 @@
 2
 ],
 "hash_ribbon": [
-7,
-5
+8,
+6
 ],
 "mvrv": [
-4,
+5,
 1
 ]
 },
 "gold": {
 "strong_levels": [
-39,
-25
+41,
+26
 ],
 "option_walls": [
-53,
-28
+55,
+29
 ],
 "dollar": [
-61,
-40
+63,
+41
 ],
 "rates": [
-82,
-23
+85,
+24
 ],
 "open_gaps": [
-87,
-43
+90,
+45
 ],
 "yesterday": [
-87,
-54
+90,
+55
 ],
 "last_week": [
-87,
-50
+90,
+52
 ],
 "vwap": [
-79,
-47
+82,
+48
 ],
 "busy_zones": [
-58,
+59,
 36
 ],
 "trend_ladder": [
-53,
+54,
 20
 ],
 "tf_agree": [
-62,
-36
+64,
+37
 ],
 "open_lines": [
-87,
-47
+90,
+48
 ],
 "buyers_sellers": [
-53,
+56,
 32
 ],
 "big_option_trades": [
-79,
-32
+82,
+34
 ],
 "silver_check": [
-79,
-29
+82,
+31
 ],
 "central_banks": [
-87,
-29
+90,
+30
 ],
 "stock_mood": [
-29,
+30,
 13
 ],
 "world_money": [
-81,
-22
+84,
+24
 ],
 "verdict": [
-59,
+60,
 28
 ],
 "clean_choppy": [
@@ -231,20 +231,20 @@
 21
 ],
 "gs_ratio": [
-16,
-13
+17,
+14
 ],
 "miners": [
-16,
-3
+17,
+4
 ],
 "inflation_exp": [
 11,
 9
 ],
 "weekly_trend": [
-16,
-13
+17,
+14
 ],
 "move_speed": [
 27,
@@ -255,35 +255,35 @@
 24
 ],
 "asia_box": [
-31,
+32,
 21
 ],
 "pcr_today": [
-29,
-11
+30,
+12
 ],
 "money_in_out": [
-52,
-24
+55,
+25
 ],
 "stretch": [
 30,
 11
 ],
 "max_pain": [
-16,
-6
+19,
+7
 ],
 "push_weaker": [
 8,
 4
 ],
 "big_players": [
-17,
-5
+20,
+6
 ],
 "season": [
-2,
+3,
 0
 ]
 }
