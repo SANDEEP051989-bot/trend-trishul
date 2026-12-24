@@ -1,47 +1,47 @@
 {
 "btc": {
 "big_players": [
-151,
+152,
 108
 ],
 "dollar": [
-118,
-88
+119,
+89
 ],
 "rates": [
 141,
 58
 ],
 "open_gaps": [
-146,
-46
+147,
+47
 ],
 "first_hour": [
-55,
+56,
 32
 ],
 "yesterday": [
-151,
+152,
 84
 ],
 "last_week": [
-151,
+152,
 101
 ],
 "vwap": [
-142,
+143,
 79
 ],
 "trend_ladder": [
-87,
-34
+88,
+35
 ],
 "tf_agree": [
-103,
+104,
 66
 ],
 "open_lines": [
-151,
+152,
 101
 ],
 "pcr_today": [
@@ -49,24 +49,24 @@
 55
 ],
 "big_option_trades": [
-150,
-79
+151,
+80
 ],
 "us_buyers": [
-137,
-100
+138,
+101
 ],
 "whales": [
-109,
+110,
 30
 ],
 "stock_mood": [
-65,
+66,
 38
 ],
 "world_money": [
-142,
-64
+143,
+65
 ],
 "stablecoins": [
 27,
@@ -81,15 +81,15 @@
 24
 ],
 "buyers_sellers": [
-75,
+76,
 44
 ],
 "verdict": [
-110,
+111,
 67
 ],
 "asia_box": [
-44,
+45,
 22
 ],
 "eth_lead": [
@@ -97,31 +97,31 @@
 8
 ],
 "busy_zones": [
-76,
+77,
 45
 ],
 "move_speed": [
-43,
+44,
 23
 ],
 "stretch": [
-36,
-8
+37,
+9
 ],
 "clean_choppy": [
 42,
 30
 ],
 "max_pain": [
-42,
+43,
 9
 ],
 "option_walls": [
-95,
-63
+96,
+64
 ],
 "money_in_out": [
-66,
+67,
 32
 ],
 "crowd": [
@@ -151,7 +151,7 @@
 },
 "gold": {
 "strong_levels": [
-43,
+44,
 28
 ],
 "option_walls": [
@@ -159,7 +159,7 @@
 29
 ],
 "dollar": [
-64,
+65,
 42
 ],
 "rates": [
@@ -167,15 +167,15 @@
 24
 ],
 "open_gaps": [
-92,
-45
+93,
+46
 ],
 "yesterday": [
-92,
+93,
 57
 ],
 "last_week": [
-92,
+93,
 54
 ],
 "vwap": [
@@ -183,11 +183,11 @@
 50
 ],
 "busy_zones": [
-60,
+61,
 37
 ],
 "trend_ladder": [
-55,
+56,
 21
 ],
 "tf_agree": [
@@ -195,7 +195,7 @@
 39
 ],
 "open_lines": [
-92,
+93,
 50
 ],
 "buyers_sellers": [
@@ -203,23 +203,23 @@
 33
 ],
 "big_option_trades": [
-84,
-35
+85,
+36
 ],
 "silver_check": [
-82,
+83,
 31
 ],
 "central_banks": [
-92,
-30
+93,
+31
 ],
 "stock_mood": [
 30,
 13
 ],
 "world_money": [
-86,
+87,
 26
 ],
 "verdict": [
@@ -251,20 +251,20 @@
 16
 ],
 "first_hour": [
-34,
-25
+35,
+26
 ],
 "asia_box": [
 33,
 22
 ],
 "pcr_today": [
-32,
-12
+33,
+13
 ],
 "money_in_out": [
-57,
-25
+58,
+26
 ],
 "stretch": [
 30,
@@ -279,8 +279,8 @@
 4
 ],
 "big_players": [
-22,
-6
+23,
+7
 ],
 "season": [
 3,
