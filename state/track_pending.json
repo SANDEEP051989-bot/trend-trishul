@@ -194,5 +194,27 @@
 "stock_mood": 1.0,
 "world_money": -1.0
 }
+},
+{
+"t": 1798317728.383932,
+"a": "btc",
+"p": 49418.68,
+"v": {
+"strong_levels": 0.5,
+"money_in_out": 1.0,
+"big_players": -1.0,
+"open_gaps": 0.5,
+"yesterday": -0.3,
+"last_week": 1.0,
+"vwap": 1.0,
+"trend_ladder": -1.0,
+"tf_agree": 1.0,
+"open_lines": -0.3333333333333333,
+"big_option_trades": 0.5,
+"us_buyers": -1.0,
+"whales": 1.0,
+"stock_mood": 1.0,
+"world_money": -1.0
+}
 }
 ]
