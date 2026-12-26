@@ -130,31 +130,6 @@
 }
 },
 {
-"t": 1798181935.82036,
-"a": "btc",
-"p": 49694.15,
-"v": {
-"strong_levels": -0.5,
-"money_in_out": 1.0,
-"big_players": -1.0,
-"open_gaps": -0.5,
-"yesterday": 0.3,
-"last_week": 1.0,
-"vwap": 1.0,
-"trend_ladder": 1.0,
-"tf_agree": 1.0,
-"stretch": -0.5,
-"open_lines": 0.3333333333333333,
-"pcr_today": 1.0,
-"max_pain": 0.5,
-"big_option_trades": 0.5,
-"whales": 1.0,
-"stock_mood": 1.0,
-"world_money": -1.0,
-"verdict": 1
-}
-},
-{
 "t": 1798209409.676917,
 "a": "gold",
 "p": 3644.800048828125,
@@ -177,32 +152,6 @@
 }
 },
 {
-"t": 1798209409.676917,
-"a": "btc",
-"p": 49465.58,
-"v": {
-"strong_levels": -0.5,
-"money_in_out": 1.0,
-"big_players": -1.0,
-"open_gaps": -0.5,
-"first_hour": -1.0,
-"yesterday": 0.3,
-"last_week": 1.0,
-"vwap": -1.0,
-"trend_ladder": 1.0,
-"open_lines": 0.3333333333333333,
-"buyers_sellers": 1.0,
-"big_option_trades": -0.5,
-"whales": 1.0,
-"stock_mood": 1.0,
-"world_money": -1.0,
-"fear_greed": 0.5,
-"mvrv": 0.5,
-"weekly_trend": -1.0,
-"hash_ribbon": -0.3
-}
-},
-{
 "t": 1798261246.549493,
 "a": "btc",
 "p": 49041.41,
@@ -217,6 +166,29 @@
 "clean_choppy": -1.0,
 "open_lines": -0.3333333333333333,
 "big_option_trades": -0.5,
+"us_buyers": -1.0,
+"whales": 1.0,
+"stock_mood": 1.0,
+"world_money": -1.0
+}
+},
+{
+"t": 1798304335.120627,
+"a": "btc",
+"p": 49322.07,
+"v": {
+"strong_levels": 0.5,
+"money_in_out": 1.0,
+"big_players": -1.0,
+"open_gaps": 0.5,
+"yesterday": -0.3,
+"last_week": 1.0,
+"vwap": 1.0,
+"trend_ladder": -1.0,
+"tf_agree": 1.0,
+"open_lines": -0.3333333333333333,
+"buyers_sellers": 1.0,
+"big_option_trades": 0.5,
 "us_buyers": -1.0,
 "whales": 1.0,
 "stock_mood": 1.0,

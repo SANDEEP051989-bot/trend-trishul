@@ -1,8 +1,8 @@
 {
 "btc": {
 "big_players": [
-159,
-111
+161,
+113
 ],
 "dollar": [
 122,
@@ -13,79 +13,79 @@
 58
 ],
 "open_gaps": [
-154,
-49
+156,
+51
 ],
 "first_hour": [
-58,
-34
+59,
+35
 ],
 "yesterday": [
-159,
+161,
 87
 ],
 "last_week": [
-159,
+161,
 106
 ],
 "vwap": [
-149,
-83
+151,
+84
 ],
 "trend_ladder": [
-91,
+93,
 36
 ],
 "tf_agree": [
-109,
+110,
 70
 ],
 "open_lines": [
-159,
+161,
 104
 ],
 "pcr_today": [
-82,
+83,
 57
 ],
 "big_option_trades": [
-158,
-85
+160,
+86
 ],
 "us_buyers": [
 145,
 102
 ],
 "whales": [
-117,
+119,
 36
 ],
 "stock_mood": [
-73,
+75,
 44
 ],
 "world_money": [
-150,
-66
+152,
+68
 ],
 "stablecoins": [
 29,
 22
 ],
 "weekly_trend": [
-30,
-16
+31,
+17
 ],
 "strong_levels": [
-49,
-25
+51,
+27
 ],
 "buyers_sellers": [
-80,
+81,
 46
 ],
 "verdict": [
-113,
+114,
 68
 ],
 "asia_box": [
@@ -105,15 +105,15 @@
 23
 ],
 "stretch": [
-38,
-9
+39,
+10
 ],
 "clean_choppy": [
 45,
 32
 ],
 "max_pain": [
-50,
+51,
 15
 ],
 "option_walls": [
@@ -121,7 +121,7 @@
 65
 ],
 "money_in_out": [
-73,
+75,
 37
 ],
 "crowd": [
@@ -133,7 +133,7 @@
 3
 ],
 "fear_greed": [
-17,
+18,
 7
 ],
 "forced_closings": [
@@ -141,11 +141,11 @@
 2
 ],
 "hash_ribbon": [
-11,
-6
+12,
+7
 ],
 "mvrv": [
-8,
+9,
 4
 ]
 },
