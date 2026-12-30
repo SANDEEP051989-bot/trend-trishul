@@ -1,9 +1,9 @@
 {
  "sent": {
   "btc_short": "2026-12-30 00",
-  "btc_full": "2026-12-29 08",
+  "btc_full": "2026-12-30 20",
   "gold_short": "2026-12-30 00",
-  "gold_full": "2026-12-29 08"
+  "gold_full": "2026-12-30 20"
  },
  "alarm_on": {
   "gold": false,
